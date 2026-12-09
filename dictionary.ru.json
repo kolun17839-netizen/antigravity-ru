@@ -1,0 +1,20 @@
+[
+  {
+    "index": 2144,
+    "key": "jetskiConfiguration",
+    "source": "Agent Window",
+    "translation": "Окно агента"
+  },
+  {
+    "index": 5002,
+    "key": "showBrowserAllowlist",
+    "source": "Show Browser Allowlist",
+    "translation": "Показать список разрешений браузера"
+  },
+  {
+    "index": 5003,
+    "key": "openAntigravitySettings",
+    "source": "Open {0} User Settings",
+    "translation": "Открыть пользовательские настройки {0}"
+  }
+]

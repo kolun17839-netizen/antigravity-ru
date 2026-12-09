@@ -1,0 +1,5 @@
+__pycache__/
+*.vsix
+*.vsix.sha256
+dist/
+base-local/
